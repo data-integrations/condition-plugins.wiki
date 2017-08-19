@@ -10,6 +10,6 @@ Is a map variable that contain values  ,
 
 `token['<plugin-name>']['input'|'output'|'error']`
 
-### Global Variables
+## Global Variables
 
 `global['pipeline'|'namespace'|'logical_start_time'|'plugin']`)
