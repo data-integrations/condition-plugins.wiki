@@ -1,0 +1,1 @@
+Conditional Plugin - A boolean expression to control flow in pipeline.
