@@ -5,4 +5,4 @@
 * [Macros](Macros)
 * [Transient Dataset](Transient-Dataset)
 * [Examples](Examples)
-* [FAQ](Frequently-Asked-Questions-(FAQ))
+* [FAQ](FAQ)
