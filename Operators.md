@@ -3,7 +3,7 @@ Following are the boolean operators that can be used within the boolean expressi
 | Type | Description |
 | ---- | ----------- |
 | **Boolean** `and` or `&` | The operator `&&` can be used as well as the word `and` to specify composing conditions, e.g. ```cond1 and cond2``` and ```cond1 && cond2```|
-| **Boolean** `or` or `\|\|` | The operator `\|\|` can be used as well as the word `or` to specify composing conditions, e.g. ```cond1 or cond2``` and ```cond1 \|\| cond2``` |
+| **Boolean** `or` or &#x7C;&#x7C; | The operator &#x7C;&#x7C; can be used as well as the word `or` to specify composing conditions, e.g. ```cond1 or cond2``` and ```cond1``` &#x7C;&#x7C; ```cond2``` |
 | **Boolean** `not` or `!` | The operator `!` can be used as well as the word `not` to specify composing conditions, e.g. ```!cond``` and ```not cond``` | 
 | **Boolean** `&` | The bitwise operator `&` is used as follows ```!cond``` and ```not cond``` |
 | **Ternary conditional** `?:`	 | The ternary conditional operator `condition ? if_true : if_false` operator can be used as well as the abbreviation value `?:` `if_false` which returns the value if its evaluation is defined, non-null and non-false.The condition will evaluate to false when it refers to an undefined variable or null. e.g. ```val1 ? val1 : val2``` and ```val1 ?: val2 ```, Where `val1` and `val2` could be `true` or `false`. | 
